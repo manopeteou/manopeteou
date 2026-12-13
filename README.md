@@ -1,10 +1,11 @@
 <div align="center">
 
 # 👋 Hi, I'm Manassé
-
+</div>
 # 💫 About Me:
 🔭 I’m currently working on: AI-powered web applications <br>🌱 I’m currently learning: Full-Stack JavaScript (React, Node.js), Python & LLM APIs<br>💡 Building in public: Sharing my daily coding journey on X (@manopeteou) & LinkedIn<br>💬 Ask me about: Web Development, AI Integration, Chatbots & Automation<br>📫 Reach me at: manassepeteou@gmail.com<br>🤝 Open to: Remote Internships, Junior Remote Roles & Freelance AI Projects
 
+<img src="https://www.animatedimages.org/data/media/562/animated-line-image-0184.gif" width="1920" />
 
 ## 🌐 Socials:
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/manopeteou) [![X](https://img.shields.io/badge/X-black.svg?logo=X&logoColor=white)](https://x.com/@manopeteou) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:manassepeteou@gmail.com) 
