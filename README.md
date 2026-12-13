@@ -93,7 +93,7 @@ const developer = {
 
 ## 🛠️ Projects Roadmap *(Building in Public)*
 
-I am currently building my portfolio step-by-step during my **AI Builder & Full-Stack Developer** track. Follow my progress here and on [X](https://x.com):
+I am currently building my portfolio step-by-step during my **AI Builder & Full-Stack Developer** track. Follow my progress here and on [X (@manopeteou)](https://x.com):
 
 | Status | Project | Planned Features | Target Stack |
 | :---: | --- | --- | --- |
