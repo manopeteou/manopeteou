@@ -2,14 +2,6 @@
 
 # 👋 Hi, I'm Manassé
 
-[<img align="right" alt="Chill gif" src="https://pin.it/EpTSCruug" width="500" height="300" />](https://github.com/iamAntimPal?tab=repositories)
-
-<div align="left">
-  <h3 align="left">
-    <img height="25" src="./assets/cat.gif" width="45" />🎯About Me: <img src="./assets/hot.gif">
-  </h3>
-
-
 # 💫 About Me:
 🔭 I’m currently working on: AI-powered web applications <br>🌱 I’m currently learning: Full-Stack JavaScript (React, Node.js), Python & LLM APIs<br>💡 Building in public: Sharing my daily coding journey on X (@manopeteou) & LinkedIn<br>💬 Ask me about: Web Development, AI Integration, Chatbots & Automation<br>📫 Reach me at: manassepeteou@gmail.com<br>🤝 Open to: Remote Internships, Junior Remote Roles & Freelance AI Projects
 
