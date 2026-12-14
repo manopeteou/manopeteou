@@ -4,7 +4,7 @@
 # 👋 Hi, I'm Manassé
 
 
-# 💫 About Me:
+## 💫 About Me:
 <strong>🔭 I’m currently working on: AI-powered web applications <br>🌱 I’m currently learning: Full-Stack JavaScript (React, Node.js), Python & LLM APIs<br>💡 Building in public: Sharing my daily coding journey on X (@manopeteou) & LinkedIn<br>💬 Ask me about: Web Development, AI Integration, Chatbots & Automation<br>📫 Reach me at: manassepeteou@gmail.com<br>🤝 Open to: Remote Internships, Junior Remote Roles & Freelance AI Projects</strong>
 </div>
 
