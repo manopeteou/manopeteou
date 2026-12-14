@@ -12,7 +12,7 @@
 
 <div align="center">
 
-### Full Stack AI Developer
+## Full Stack Developer | AI Builder | Open-Source Contributor
 
 <!-- My socials -->
 ## 🌐 Socials:
@@ -21,7 +21,7 @@
 
 </div>
 
-# <img src="https://user-images.githubusercontent.com/74038190/216122041-518ac897-8d92-4c6b-9b3f-ca01dcaf38ee.png" alt="Fire" width="40" />  My life in code
+# <img src="https://user-images.githubusercontent.com/74038190/216122041-518ac897-8d92-4c6b-9b3f-ca01dcaf38ee.png" alt="Fire" width="40" />  My life in code in Two Versions
 
 ```typescript
 const developer = {
@@ -47,6 +47,29 @@ const developer = {
   },
   motto: "Solve real problems first, write clean code second."
 };
+
+```
+
+```python
+class AIBuilder:
+    def __init__(self):
+        self.name = "Manassé PETEOU"
+        self.role = "Full-Stack Developer & AI Builder"
+        self.location = "Lomé, Togo 🇹🇬 | Open to 100% Remote 🌍"
+        self.languages = ["Python", "JavaScript", "TypeScript", "SQL"]
+        self.frameworks = ["React", "Next.js", "Node.js", "PyTorch"]
+        self.databases = ["PostgreSQL", "MongoDB", "Supabase"]
+        self.building_in_public = True
+
+    def current_focus(self):
+        return [
+            "Many Things are coming ...",
+        ]
+
+    def status(self):
+        return "Ready to ship clean code and smart AI features remotely 🚀"
+
+manasse = AIBuilder()
 
 ```
 
