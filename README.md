@@ -27,7 +27,7 @@
 const developer = {
   name: "Manassé PETEOU",
   role: "Full-Stack Developer & AI Builder",
-  location: "Lomé, Togo 🇹🇬 (100% Remote Ready 🌍)",
+  location: "Lomé, Togo 🇹🇬",
   background: "From Customer Tech Support to Building AI-Powered Web Apps",
   coreStack: {
     languages: ["JavaScript", "TypeScript", "Python", "HTML5", "CSS3"],
@@ -55,7 +55,7 @@ class AIBuilder:
     def __init__(self):
         self.name = "Manassé PETEOU"
         self.role = "Full-Stack Developer & AI Builder"
-        self.location = "Lomé, Togo 🇹🇬 | Open to 100% Remote 🌍"
+        self.location = "Lomé, Togo 🇹🇬 "
         self.languages = ["Python", "JavaScript", "TypeScript", "SQL"]
         self.frameworks = ["React", "Next.js", "Node.js", "PyTorch"]
         self.databases = ["PostgreSQL", "MongoDB", "Supabase"]
