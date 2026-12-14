@@ -1,3 +1,4 @@
+<!-- Intro -->
 <div align="center">
 
 # 👋 Hi, I'm Manassé
@@ -12,12 +13,14 @@
 
 ### Full Stack AI Developer
 
+<!-- My socials -->
 ## 🌐 Socials:
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/manopeteou) 
 [![X](https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white)](https://x.com/@manopeteou) 
 
 </div>
 
+<!-- My Stacks -->
 # <img src='https://user-images.githubusercontent.com/74038190/206662607-d9e7591e-bbf9-42f9-9386-29efc927bc16.gif' width="40"> Tech Stack:
 <table>
 <tr>
@@ -73,6 +76,7 @@
 </tr> 
 </table>
 
+<!-- Github metrics -->
 # 📊 GitHub Stats:
 ![](https://github-readme-stats.shion.dev/api?username=manopeteou&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
 ![](https://streak-stats.demolab.com/?user=manopeteou&theme=dark&hide_border=false)<br/>
@@ -93,4 +97,10 @@
   ## 💰 You can help me by Donating
   [![Patreon](https://img.shields.io/badge/Patreon-F96854?style=for-the-badge&logo=patreon&logoColor=white)](https://patreon.com/manopeteou) 
 
-  
+<!-- Profile End -->
+<img src="https://www.animatedimages.org/data/media/562/animated-line-image-0184.gif" width="1920" />
+<img height="80" alt="Thanks for visiting my profile! Let's connect and build something amazing together! 🚀" width="100%" src="https://raw.githubusercontent.com/BrunnerLivio/brunnerlivio/master/images/marquee.svg" />
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=60&section=footer&width=100"/>
+</p>
