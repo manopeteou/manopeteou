@@ -21,6 +21,35 @@
 
 </div>
 
+# <img src="https://user-images.githubusercontent.com/74038190/216122041-518ac897-8d92-4c6b-9b3f-ca01dcaf38ee.png" alt="Fire" width="40" />  My life in code
+
+```typescript
+const developer = {
+  name: "Manassé PETEOU",
+  role: "Full-Stack Developer & AI Builder",
+  location: "Lomé, Togo 🇹🇬 (100% Remote Ready 🌍)",
+  background: "From Customer Tech Support to Building AI-Powered Web Apps",
+  coreStack: {
+    languages: ["JavaScript", "TypeScript", "Python", "HTML5", "CSS3"],
+    frontend: ["React", "Next.js", "Vite"],
+    backendAndDB: ["Node.js", "PostgreSQL", "MongoDB", "Supabase"],
+    aiAndTools: ["PyTorch", "LLM APIs & RAG", "Git", "Vercel"]
+  },
+  currentMission: [
+    "Building real-world AI projects in public (#BuildInPublic)",
+    "Mastering Full-Stack AI architecture",
+    "Looking for a remote internship or junior role"
+  ],
+  socials: {
+    github: "github.com/manopeteou",
+    linkedin: "linkedin.com/in/manopeteou",
+    x: "@manopeteou"
+  },
+  motto: "Solve real problems first, write clean code second."
+};
+
+```
+
 <!-- My Stacks -->
 # <img src='https://user-images.githubusercontent.com/74038190/206662607-d9e7591e-bbf9-42f9-9386-29efc927bc16.gif' width="40"> Tech Stack:
 <table>
