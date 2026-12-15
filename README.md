@@ -54,7 +54,7 @@ class AIBuilder:
         self.name = "Manassé PETEOU"
         self.role = "Full-Stack Developer & AI Builder"
         self.location = "Lomé, Togo 🇹🇬 "
-        self.languages = ["Python", "JavaScript", "TypeScript", "SQL"]
+        self.languages = ["Python", "JavaScript", "TypeScript"]
         self.frameworks = ["React", "Next.js", "Node.js", "PyTorch"]
         self.databases = ["PostgreSQL", "MongoDB", "Supabase"]
         self.building_in_public = True
@@ -65,7 +65,7 @@ class AIBuilder:
         ]
 
     def status(self):
-        return "Ready to ship clean code and smart AI features remotely 🚀"
+        return "Ready to ship clean code and smart AI features 🚀"
 
 manasse = AIBuilder()
 
