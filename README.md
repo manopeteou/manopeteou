@@ -34,7 +34,7 @@ const developer = {
     aiAndTools: ["PyTorch", "LLM APIs & RAG", "Git", "Vercel"]
   },
   currentMission: [
-    "Building real-world AI projects in public (#BuildInPublic)",
+    "Building real-world AI projects(#BuildInPublic)",
     "Mastering Full-Stack AI architecture",
     "Looking for a remote internship or junior role"
   ],
